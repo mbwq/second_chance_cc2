@@ -1,0 +1,19 @@
+<p>simule works!</p>
+<div class="register-container">
+  <h2>Page Register</h2>
+
+  <!-- Loader -->
+  @if (loading) {
+    <div class="loader">Chargement...</div>
+  }
+
+  <!-- Erreur -->
+  @if (errorMessage) {
+    <div class="error">{{ errorMessage }}</div>
+  }
+
+  <!-- Succès -->
+  @if (!loading && !errorMessage) {
+    <div class="success">Loaded ✅</div>
+  }
+</div>

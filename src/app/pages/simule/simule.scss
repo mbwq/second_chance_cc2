@@ -1,0 +1,19 @@
+.register-container {
+  text-align: center;
+  margin-top: 2rem;
+
+  .loader {
+    color: blue;
+    font-weight: bold;
+  }
+
+  .error {
+    color: red;
+    font-weight: bold;
+  }
+
+  .success {
+    color: green;
+    font-weight: bold;
+  }
+}

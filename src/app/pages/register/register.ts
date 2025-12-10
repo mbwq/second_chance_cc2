@@ -2,6 +2,7 @@ import { CommonModule } from '@angular/common';
 import { Component } from '@angular/core';
 import { ReactiveFormsModule, FormBuilder, Validators } from '@angular/forms';
 import { DefaultTemplate } from "../../templates/default-template/default-template";
+import { Header } from "../../components/header/header";
 
 
 @Component({

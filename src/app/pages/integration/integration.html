@@ -1,0 +1,16 @@
+<!-- integration.component.html -->
+<div class="integration-container">
+  <div class="circle big"
+       [class.hover]="hovered === '25'"
+       (mouseenter)="hovered = '25'"
+       (mouseleave)="hovered = ''">
+    25
+  </div>
+
+  <div class="circle small circle-5">5</div>
+  <div class="circle small circle-15">15</div>
+  <div class="circle small circle-55">55</div>
+  <div class="circle small circle-10">10</div>
+  <div class="circle break">HAVE<br>A<br>BREAK</div>
+</div>
+

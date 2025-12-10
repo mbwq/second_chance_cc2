@@ -1,0 +1,86 @@
+// integration.component.scss
+.integration-container {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background-color: #4f4ec9; /* Couleur exacte de l’image */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ---- Style général des cercles ---- */
+.circle {
+  position: absolute;
+  border: 4px solid #ffffff;
+  border-radius: 50%;
+  background-color: transparent;
+  color: white;
+  font-weight: 500;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  letter-spacing: 1px;
+  transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+
+  &.hover {
+    transform: scale(1.18);
+    background-color: white;
+    color: #4f4ec9;
+  }
+}
+
+/* ---- Dimensions exactes ---- */
+.big {
+  width: 200px;
+  height: 200px;
+  font-size: 3.8rem;
+}
+
+.small {
+  width: 110px;
+  height: 110px;
+  font-size: 2rem;
+}
+
+/* ---- HAVE A BREAK ---- */
+.break {
+  width: 160px;
+  height: 160px;
+  font-size: 1.3rem;
+  line-height: 1.3;
+  text-align: center;
+}
+
+/* ---- Positionnement précis ---- */
+.circle.big {
+  top: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.circle-5 {
+  top: 25%;
+  right: 28%;
+}
+
+.circle-15 {
+  top: 28%;
+  left: 25%;
+}
+
+.circle-55 {
+  top: 48%;
+  left: 42%;
+}
+
+.circle-10 {
+  top: 48%;
+  right: 25%;
+}
+
+.break {
+  top: 68%;
+  left: 50%;
+  transform: translateX(-50%);
+}
